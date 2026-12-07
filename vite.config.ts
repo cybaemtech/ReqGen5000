@@ -38,6 +38,8 @@ export default defineConfig(async () => {
     build: {
       outDir: path.resolve(__dirname, "dist/public"),
       emptyOutDir: true,
+      reportCompressedSize: false,
+      sourcemap: false,
     },
 
     server: {

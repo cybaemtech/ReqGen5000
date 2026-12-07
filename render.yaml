@@ -10,5 +10,3 @@ services:
         value: production
       - key: USE_MYSQL
         value: "false"
-      - key: NODE_OPTIONS
-        value: --max-old-space-size=384
