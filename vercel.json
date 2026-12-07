@@ -1,0 +1,9 @@
+{
+  "installCommand": "PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true npm install --include=dev --no-audit --no-fund",
+  "buildCommand": "npx vite build",
+  "outputDirectory": "dist/public",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
