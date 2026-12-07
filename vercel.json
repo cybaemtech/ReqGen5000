@@ -1,6 +1,6 @@
 {
   "installCommand": "PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true npm install --include=dev --no-audit --no-fund",
-  "buildCommand": "npx vite build",
+  "buildCommand": "npx vite build && npx esbuild server/vercel.ts --platform=node --packages=external --bundle --format=esm --outfile=api/index.mjs",
   "outputDirectory": "dist/public",
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api" },
