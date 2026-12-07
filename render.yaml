@@ -3,10 +3,12 @@ services:
     name: reqgen5000
     runtime: node
     plan: free
-    buildCommand: npm install --include=dev && npm run build
+    buildCommand: npm install --include=dev --no-audit --no-fund && npm run build && npm prune --omit=dev
     startCommand: npm start
     envVars:
       - key: NODE_ENV
         value: production
       - key: USE_MYSQL
         value: "false"
+      - key: PUPPETEER_SKIP_CHROMIUM_DOWNLOAD
+        value: "true"

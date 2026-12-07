@@ -40,6 +40,7 @@ export default defineConfig(async () => {
       emptyOutDir: true,
       reportCompressedSize: false,
       sourcemap: false,
+      chunkSizeWarningLimit: 1000,
     },
 
     server: {
